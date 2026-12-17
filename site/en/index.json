@@ -1,0 +1,352 @@
+{
+  "title": "New Millennium",
+  "author": "New Millennial Wayfarer",
+  "authorUrl": "/en/about/",
+  "categories": [
+    {
+      "slug": "essays",
+      "label": "Essays",
+      "labelEn": "Essays",
+      "url": "/en/category/essays/"
+    },
+    {
+      "slug": "fiction",
+      "label": "Fiction",
+      "labelEn": "Fiction",
+      "url": "/en/category/fiction/"
+    }
+  ],
+  "tags": [
+    {
+      "slug": "technology-and-society",
+      "label": "Technology and Society",
+      "labelEn": "Technology and Society",
+      "url": "/en/tags/technology-and-society/",
+      "count": 4
+    },
+    {
+      "slug": "artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "labelEn": "Artificial Intelligence",
+      "url": "/en/tags/artificial-intelligence/",
+      "count": 3
+    },
+    {
+      "slug": "economy-and-finance",
+      "label": "Economy and Finance",
+      "labelEn": "Economy and Finance",
+      "url": "/en/tags/economy-and-finance/",
+      "count": 1
+    },
+    {
+      "slug": "knowledge-and-cognition",
+      "label": "Knowledge and Cognition",
+      "labelEn": "Knowledge and Cognition",
+      "url": "/en/tags/knowledge-and-cognition/",
+      "count": 2
+    },
+    {
+      "slug": "population-and-fertility",
+      "label": "Fertility and Population",
+      "labelEn": "Fertility and Population",
+      "url": "/en/tags/population-and-fertility/",
+      "count": 1
+    },
+    {
+      "slug": "modernity",
+      "label": "Modernity",
+      "labelEn": "Modernity",
+      "url": "/en/tags/modernity/",
+      "count": 2
+    },
+    {
+      "slug": "science-fiction",
+      "label": "Science Fiction",
+      "labelEn": "Science Fiction",
+      "url": "/en/tags/science-fiction/",
+      "count": 1
+    },
+    {
+      "slug": "space-exploration",
+      "label": "Space Exploration",
+      "labelEn": "Space Exploration",
+      "url": "/en/tags/space-exploration/",
+      "count": 1
+    },
+    {
+      "slug": "civilization",
+      "label": "Evolution of Civilization",
+      "labelEn": "Evolution of Civilization",
+      "url": "/en/tags/civilization/",
+      "count": 2
+    },
+    {
+      "slug": "politics-and-power",
+      "label": "Politics and Power",
+      "labelEn": "Politics and Power",
+      "url": "/en/tags/politics-and-power/",
+      "count": 1
+    }
+  ],
+  "articles": [
+    {
+      "title": "The Debt Singularity and the Technological Singularity",
+      "seoTitle": "The Debt and Technology Singularities: Global Debt, AI, and Crisis | New Millennium",
+      "description": "Examines the expansion of global debt, tensions between finance and the real economy, whether an AI-driven technological breakthrough could defuse the crisis, and the risks ahead.",
+      "slug": "debt-and-technology",
+      "kind": "essay",
+      "category": "essays",
+      "tags": [
+        {
+          "slug": "artificial-intelligence",
+          "label": "Artificial Intelligence",
+          "labelEn": "Artificial Intelligence"
+        },
+        {
+          "slug": "economy-and-finance",
+          "label": "Economy and Finance",
+          "labelEn": "Economy and Finance"
+        },
+        {
+          "slug": "technology-and-society",
+          "label": "Technology and Society",
+          "labelEn": "Technology and Society"
+        }
+      ],
+      "pinned": true,
+      "author": "New Millennial Wayfarer",
+      "url": "/en/articles/debt-and-technology/",
+      "markdown": "/downloads/en/debt-and-technology.md",
+      "latex": "/downloads/en/debt-and-technology.tex",
+      "original": {
+        "title": "债务奇点与技术奇点",
+        "url": "/articles/debt-and-technology/"
+      },
+      "translatedBy": "GPT",
+      "chapters": []
+    },
+    {
+      "title": "Democracy and Violence",
+      "seoTitle": "Democracy and Violence: Ballots, Total War, and Popular Power | New Millennium",
+      "description": "Explores whether ballots create popular power or confirm it, how total war and mass mobilization shaped democracy, and why public power later concentrates among elites.",
+      "slug": "democracy-and-violence",
+      "kind": "essay",
+      "category": "essays",
+      "tags": [
+        {
+          "slug": "politics-and-power",
+          "label": "Politics and Power",
+          "labelEn": "Politics and Power"
+        },
+        {
+          "slug": "civilization",
+          "label": "Evolution of Civilization",
+          "labelEn": "Evolution of Civilization"
+        },
+        {
+          "slug": "modernity",
+          "label": "Modernity",
+          "labelEn": "Modernity"
+        }
+      ],
+      "pinned": false,
+      "author": "New Millennial Wayfarer",
+      "url": "/en/articles/democracy-and-violence/",
+      "markdown": "/downloads/en/democracy-and-violence.md",
+      "latex": "/downloads/en/democracy-and-violence.tex",
+      "original": {
+        "title": "民主与暴力",
+        "url": "/articles/democracy-and-violence/"
+      },
+      "translatedBy": "GPT",
+      "chapters": []
+    },
+    {
+      "title": "Fluctuations",
+      "seoTitle": "Fluctuations: A Science-Fiction Novel of Solar Change and Civilization | New Millennium",
+      "description": "A six-chapter science-fiction novel spanning near-Sun exploration, solar decline, civilizational upheaval, digital life, interstellar travel, and stellar consciousness.",
+      "slug": "zhangluo",
+      "kind": "book",
+      "category": "fiction",
+      "tags": [
+        {
+          "slug": "science-fiction",
+          "label": "Science Fiction",
+          "labelEn": "Science Fiction"
+        },
+        {
+          "slug": "space-exploration",
+          "label": "Space Exploration",
+          "labelEn": "Space Exploration"
+        },
+        {
+          "slug": "civilization",
+          "label": "Evolution of Civilization",
+          "labelEn": "Evolution of Civilization"
+        }
+      ],
+      "pinned": false,
+      "author": "New Millennial Wayfarer",
+      "url": "/en/articles/zhangluo/",
+      "markdown": "/downloads/en/zhangluo.md",
+      "latex": "/downloads/en/zhangluo.tex",
+      "original": {
+        "title": "涨落",
+        "url": "/articles/zhangluo/"
+      },
+      "translatedBy": "GPT",
+      "chapters": [
+        {
+          "title": "The Probe",
+          "number": 1,
+          "url": "/en/articles/zhangluo/1/",
+          "markdown": "/downloads/en/zhangluo-1.md",
+          "latex": "/downloads/en/zhangluo-1.tex"
+        },
+        {
+          "title": "The Black Tide",
+          "number": 2,
+          "url": "/en/articles/zhangluo/2/",
+          "markdown": "/downloads/en/zhangluo-2.md",
+          "latex": "/downloads/en/zhangluo-2.tex"
+        },
+        {
+          "title": "The Wandering Soul",
+          "number": 3,
+          "url": "/en/articles/zhangluo/3/",
+          "markdown": "/downloads/en/zhangluo-3.md",
+          "latex": "/downloads/en/zhangluo-3.tex"
+        },
+        {
+          "title": "The Torrent",
+          "number": 4,
+          "url": "/en/articles/zhangluo/4/",
+          "markdown": "/downloads/en/zhangluo-4.md",
+          "latex": "/downloads/en/zhangluo-4.tex"
+        },
+        {
+          "title": "The Surge",
+          "number": 5,
+          "url": "/en/articles/zhangluo/5/",
+          "markdown": "/downloads/en/zhangluo-5.md",
+          "latex": "/downloads/en/zhangluo-5.tex"
+        },
+        {
+          "title": "Awakening",
+          "number": 6,
+          "url": "/en/articles/zhangluo/6/",
+          "markdown": "/downloads/en/zhangluo-6.md",
+          "latex": "/downloads/en/zhangluo-6.tex"
+        }
+      ]
+    },
+    {
+      "title": "The Lock on Knowledge",
+      "seoTitle": "The Lock on Knowledge: Limits of Knowledge Growth and Large Language Models | New Millennium",
+      "description": "Explores the limits imposed by accumulating knowledge and specialization, and the boundaries of large language models in discovery, context capacity, and formal science.",
+      "slug": "knowledge-lock",
+      "kind": "essay",
+      "category": "essays",
+      "tags": [
+        {
+          "slug": "artificial-intelligence",
+          "label": "Artificial Intelligence",
+          "labelEn": "Artificial Intelligence"
+        },
+        {
+          "slug": "knowledge-and-cognition",
+          "label": "Knowledge and Cognition",
+          "labelEn": "Knowledge and Cognition"
+        },
+        {
+          "slug": "technology-and-society",
+          "label": "Technology and Society",
+          "labelEn": "Technology and Society"
+        }
+      ],
+      "pinned": false,
+      "author": "New Millennial Wayfarer",
+      "url": "/en/articles/knowledge-lock/",
+      "markdown": "/downloads/en/knowledge-lock.md",
+      "latex": "/downloads/en/knowledge-lock.tex",
+      "original": {
+        "title": "知识之锁",
+        "url": "/articles/knowledge-lock/"
+      },
+      "translatedBy": "GPT",
+      "chapters": []
+    },
+    {
+      "title": "Isomorphism and Feeling",
+      "seoTitle": "Isomorphism and Feeling: Language, Machine Experience, and Knowledge | New Millennium",
+      "description": "A sequel to The Lock on Knowledge, exploring how language shapes machine cognition, whether rewards can become feelings, and how experience changes intelligence.",
+      "slug": "isomorphism-and-feeling",
+      "kind": "essay",
+      "category": "essays",
+      "tags": [
+        {
+          "slug": "artificial-intelligence",
+          "label": "Artificial Intelligence",
+          "labelEn": "Artificial Intelligence"
+        },
+        {
+          "slug": "knowledge-and-cognition",
+          "label": "Knowledge and Cognition",
+          "labelEn": "Knowledge and Cognition"
+        },
+        {
+          "slug": "technology-and-society",
+          "label": "Technology and Society",
+          "labelEn": "Technology and Society"
+        }
+      ],
+      "pinned": false,
+      "author": "New Millennial Wayfarer and Chatgpt",
+      "url": "/en/articles/isomorphism-and-feeling/",
+      "markdown": "/downloads/en/isomorphism-and-feeling.md",
+      "latex": "/downloads/en/isomorphism-and-feeling.tex",
+      "original": {
+        "title": "同构与感觉",
+        "url": "/articles/isomorphism-and-feeling/"
+      },
+      "translatedBy": "GPT",
+      "chapters": []
+    },
+    {
+      "title": "Fertility and Dissociation",
+      "seoTitle": "Fertility and Dissociation: Structural Roots of Low Birth Rates | New Millennium",
+      "description": "Explains low fertility through the disintegration of the reproductive chain and three forms of dissociation, asking why culture, region, and religion cannot reverse the trend.",
+      "slug": "fertility-and-dissociation",
+      "kind": "essay",
+      "category": "essays",
+      "tags": [
+        {
+          "slug": "population-and-fertility",
+          "label": "Fertility and Population",
+          "labelEn": "Fertility and Population"
+        },
+        {
+          "slug": "modernity",
+          "label": "Modernity",
+          "labelEn": "Modernity"
+        },
+        {
+          "slug": "technology-and-society",
+          "label": "Technology and Society",
+          "labelEn": "Technology and Society"
+        }
+      ],
+      "pinned": false,
+      "author": "New Millennial Wayfarer",
+      "url": "/en/articles/fertility-and-dissociation/",
+      "markdown": "/downloads/en/fertility-and-dissociation.md",
+      "latex": "/downloads/en/fertility-and-dissociation.tex",
+      "original": {
+        "title": "生育与解离",
+        "url": "/articles/fertility-and-dissociation/"
+      },
+      "translatedBy": "GPT",
+      "chapters": []
+    }
+  ]
+}

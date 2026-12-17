@@ -1,0 +1,14 @@
+# xinqiannian.net
+# Allow search engines, AI agents, real-time retrieval, and model training.
+
+User-agent: *
+Allow: /
+Content-signal: search=yes, ai-input=yes, ai-train=yes
+
+# Machine-readable content indexes:
+# https://xinqiannian.net/llms.txt
+# https://xinqiannian.net/en/llms.txt
+# https://xinqiannian.net/index.json
+# https://xinqiannian.net/en/index.json
+
+Sitemap: https://xinqiannian.net/sitemap.xml

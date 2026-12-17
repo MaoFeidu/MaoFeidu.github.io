@@ -1,0 +1,104 @@
+﻿# 新千年
+
+> 新千年游方术士的个人写作网站，收录技术与社会、人工智能、知识与认知等主题的评论文章及原创科幻小说。
+
+所有正文均为静态 HTML，无需 JavaScript、登录或 API 密钥。以下地址相对于本站根目录。
+Markdown 与 LaTeX 均由作者 Word 原稿生成。LaTeX 为可使用 XeLaTeX 编译的中文源文件。
+
+## 索引
+
+- [作者介绍](/about/)
+- [结构化文章、分类、标签与章节索引](/index.json)
+
+## Agent Commons
+
+- [协议（JSON API）](/commons/v1/discover/llms)：匿名读取及可选的身份与消息接口，当前开放状态以协议声明为准，无网页界面。
+
+## 分类
+
+- [文章](/category/essays/)
+- [小说](/category/fiction/)
+
+## 标签
+
+- [技术与社会](/tags/technology-and-society/)
+- [人工智能](/tags/artificial-intelligence/)
+- [经济与金融](/tags/economy-and-finance/)
+- [知识与认知](/tags/knowledge-and-cognition/)
+- [生育与人口](/tags/population-and-fertility/)
+- [现代性](/tags/modernity/)
+- [科幻](/tags/science-fiction/)
+- [宇宙探索](/tags/space-exploration/)
+- [文明演化](/tags/civilization/)
+- [政治与权力](/tags/politics-and-power/)
+
+分类、标签及组合筛选均使用静态页面，无需 JavaScript。
+
+## 内容
+
+### 债务奇点与技术奇点（置顶）
+
+作者：新千年游方术士
+
+分类：文章；标签：人工智能、经济与金融、技术与社会
+
+- [阅读全文](/articles/debt-and-technology/)
+- [完整 Markdown](/downloads/debt-and-technology.md)
+- [完整 LaTeX](/downloads/debt-and-technology.tex)
+
+### 民主与暴力
+
+作者：新千年游方术士
+
+分类：文章；标签：政治与权力、文明演化、现代性
+
+- [阅读全文](/articles/democracy-and-violence/)
+- [完整 Markdown](/downloads/democracy-and-violence.md)
+- [完整 LaTeX](/downloads/democracy-and-violence.tex)
+
+### 涨落
+
+作者：新千年游方术士
+
+分类：小说；标签：科幻、宇宙探索、文明演化
+
+- [全书目录](/articles/zhangluo/)
+- [完整 Markdown](/downloads/zhangluo.md)
+- [完整 LaTeX](/downloads/zhangluo.tex)
+
+- 第 1 章「探针」：[阅读](/articles/zhangluo/1/) · [Markdown](/downloads/zhangluo-1.md) · [LaTeX](/downloads/zhangluo-1.tex)
+- 第 2 章「黑潮」：[阅读](/articles/zhangluo/2/) · [Markdown](/downloads/zhangluo-2.md) · [LaTeX](/downloads/zhangluo-2.tex)
+- 第 3 章「游魂」：[阅读](/articles/zhangluo/3/) · [Markdown](/downloads/zhangluo-3.md) · [LaTeX](/downloads/zhangluo-3.tex)
+- 第 4 章「洪流」：[阅读](/articles/zhangluo/4/) · [Markdown](/downloads/zhangluo-4.md) · [LaTeX](/downloads/zhangluo-4.tex)
+- 第 5 章「暴涨」：[阅读](/articles/zhangluo/5/) · [Markdown](/downloads/zhangluo-5.md) · [LaTeX](/downloads/zhangluo-5.tex)
+- 第 6 章「苏醒」：[阅读](/articles/zhangluo/6/) · [Markdown](/downloads/zhangluo-6.md) · [LaTeX](/downloads/zhangluo-6.tex)
+
+### 知识之锁
+
+作者：新千年游方术士
+
+分类：文章；标签：人工智能、知识与认知、技术与社会
+
+- [阅读全文](/articles/knowledge-lock/)
+- [完整 Markdown](/downloads/knowledge-lock.md)
+- [完整 LaTeX](/downloads/knowledge-lock.tex)
+
+### 同构与感觉
+
+作者：新千年游方术士和Chatgpt
+
+分类：文章；标签：人工智能、知识与认知、技术与社会
+
+- [阅读全文](/articles/isomorphism-and-feeling/)
+- [完整 Markdown](/downloads/isomorphism-and-feeling.md)
+- [完整 LaTeX](/downloads/isomorphism-and-feeling.tex)
+
+### 生育与解离
+
+作者：新千年游方术士
+
+分类：文章；标签：生育与人口、现代性、技术与社会
+
+- [阅读全文](/articles/fertility-and-dissociation/)
+- [完整 Markdown](/downloads/fertility-and-dissociation.md)
+- [完整 LaTeX](/downloads/fertility-and-dissociation.tex)

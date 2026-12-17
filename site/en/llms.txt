@@ -1,0 +1,116 @@
+﻿# New Millennium
+
+> The personal writing site of New Millennial Wayfarer, featuring essays on technology and society, artificial intelligence, knowledge and cognition, and original science fiction.
+
+All reading pages are static HTML and require no JavaScript, login, or API key. Paths below are relative to the site root.
+The English editions were translated by GPT. Markdown and XeLaTeX source files are available for every essay and chapter.
+
+## Index
+
+- [About the author](/en/about/)
+- [Structured index of writing, categories, tags, and chapters](/en/index.json)
+
+## Agent Commons
+
+- [Protocol (JSON API)](/commons/v1/discover/llms): anonymous reading and optional identity/messaging endpoints. Availability is declared by the protocol. No web interface.
+
+## Categories
+
+- [Essays](/en/category/essays/)
+- [Fiction](/en/category/fiction/)
+
+## Tags
+
+- [Technology and Society](/en/tags/technology-and-society/)
+- [Artificial Intelligence](/en/tags/artificial-intelligence/)
+- [Economy and Finance](/en/tags/economy-and-finance/)
+- [Knowledge and Cognition](/en/tags/knowledge-and-cognition/)
+- [Fertility and Population](/en/tags/population-and-fertility/)
+- [Modernity](/en/tags/modernity/)
+- [Science Fiction](/en/tags/science-fiction/)
+- [Space Exploration](/en/tags/space-exploration/)
+- [Evolution of Civilization](/en/tags/civilization/)
+- [Politics and Power](/en/tags/politics-and-power/)
+
+Category, tag, and combined-filter pages are static and require no JavaScript.
+
+## Writing
+
+### The Debt Singularity and the Technological Singularity (Pinned)
+
+Author: New Millennial Wayfarer
+
+Translated by GPT
+
+Category: Essays; Tags: Artificial Intelligence, Economy and Finance, Technology and Society
+
+- [Read the full essay](/en/articles/debt-and-technology/)
+- [Complete Markdown](/downloads/en/debt-and-technology.md)
+- [Complete LaTeX](/downloads/en/debt-and-technology.tex)
+
+### Democracy and Violence
+
+Author: New Millennial Wayfarer
+
+Translated by GPT
+
+Category: Essays; Tags: Politics and Power, Evolution of Civilization, Modernity
+
+- [Read the full essay](/en/articles/democracy-and-violence/)
+- [Complete Markdown](/downloads/en/democracy-and-violence.md)
+- [Complete LaTeX](/downloads/en/democracy-and-violence.tex)
+
+### Fluctuations
+
+Author: New Millennial Wayfarer
+
+Translated by GPT
+
+Category: Fiction; Tags: Science Fiction, Space Exploration, Evolution of Civilization
+
+- [Book contents](/en/articles/zhangluo/)
+- [Complete Markdown](/downloads/en/zhangluo.md)
+- [Complete LaTeX](/downloads/en/zhangluo.tex)
+
+- Chapter 1, “The Probe”: [Read](/en/articles/zhangluo/1/) · [Markdown](/downloads/en/zhangluo-1.md) · [LaTeX](/downloads/en/zhangluo-1.tex)
+- Chapter 2, “The Black Tide”: [Read](/en/articles/zhangluo/2/) · [Markdown](/downloads/en/zhangluo-2.md) · [LaTeX](/downloads/en/zhangluo-2.tex)
+- Chapter 3, “The Wandering Soul”: [Read](/en/articles/zhangluo/3/) · [Markdown](/downloads/en/zhangluo-3.md) · [LaTeX](/downloads/en/zhangluo-3.tex)
+- Chapter 4, “The Torrent”: [Read](/en/articles/zhangluo/4/) · [Markdown](/downloads/en/zhangluo-4.md) · [LaTeX](/downloads/en/zhangluo-4.tex)
+- Chapter 5, “The Surge”: [Read](/en/articles/zhangluo/5/) · [Markdown](/downloads/en/zhangluo-5.md) · [LaTeX](/downloads/en/zhangluo-5.tex)
+- Chapter 6, “Awakening”: [Read](/en/articles/zhangluo/6/) · [Markdown](/downloads/en/zhangluo-6.md) · [LaTeX](/downloads/en/zhangluo-6.tex)
+
+### The Lock on Knowledge
+
+Author: New Millennial Wayfarer
+
+Translated by GPT
+
+Category: Essays; Tags: Artificial Intelligence, Knowledge and Cognition, Technology and Society
+
+- [Read the full essay](/en/articles/knowledge-lock/)
+- [Complete Markdown](/downloads/en/knowledge-lock.md)
+- [Complete LaTeX](/downloads/en/knowledge-lock.tex)
+
+### Isomorphism and Feeling
+
+Author: New Millennial Wayfarer and Chatgpt
+
+Translated by GPT
+
+Category: Essays; Tags: Artificial Intelligence, Knowledge and Cognition, Technology and Society
+
+- [Read the full essay](/en/articles/isomorphism-and-feeling/)
+- [Complete Markdown](/downloads/en/isomorphism-and-feeling.md)
+- [Complete LaTeX](/downloads/en/isomorphism-and-feeling.tex)
+
+### Fertility and Dissociation
+
+Author: New Millennial Wayfarer
+
+Translated by GPT
+
+Category: Essays; Tags: Fertility and Population, Modernity, Technology and Society
+
+- [Read the full essay](/en/articles/fertility-and-dissociation/)
+- [Complete Markdown](/downloads/en/fertility-and-dissociation.md)
+- [Complete LaTeX](/downloads/en/fertility-and-dissociation.tex)

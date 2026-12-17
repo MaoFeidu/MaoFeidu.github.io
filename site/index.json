@@ -1,0 +1,346 @@
+{
+  "title": "新千年",
+  "author": "新千年游方术士",
+  "authorUrl": "/about/",
+  "categories": [
+    {
+      "slug": "essays",
+      "label": "文章",
+      "labelEn": "Essays",
+      "url": "/category/essays/"
+    },
+    {
+      "slug": "fiction",
+      "label": "小说",
+      "labelEn": "Fiction",
+      "url": "/category/fiction/"
+    }
+  ],
+  "tags": [
+    {
+      "slug": "technology-and-society",
+      "label": "技术与社会",
+      "labelEn": "Technology and Society",
+      "url": "/tags/technology-and-society/",
+      "count": 4
+    },
+    {
+      "slug": "artificial-intelligence",
+      "label": "人工智能",
+      "labelEn": "Artificial Intelligence",
+      "url": "/tags/artificial-intelligence/",
+      "count": 3
+    },
+    {
+      "slug": "economy-and-finance",
+      "label": "经济与金融",
+      "labelEn": "Economy and Finance",
+      "url": "/tags/economy-and-finance/",
+      "count": 1
+    },
+    {
+      "slug": "knowledge-and-cognition",
+      "label": "知识与认知",
+      "labelEn": "Knowledge and Cognition",
+      "url": "/tags/knowledge-and-cognition/",
+      "count": 2
+    },
+    {
+      "slug": "population-and-fertility",
+      "label": "生育与人口",
+      "labelEn": "Fertility and Population",
+      "url": "/tags/population-and-fertility/",
+      "count": 1
+    },
+    {
+      "slug": "modernity",
+      "label": "现代性",
+      "labelEn": "Modernity",
+      "url": "/tags/modernity/",
+      "count": 2
+    },
+    {
+      "slug": "science-fiction",
+      "label": "科幻",
+      "labelEn": "Science Fiction",
+      "url": "/tags/science-fiction/",
+      "count": 1
+    },
+    {
+      "slug": "space-exploration",
+      "label": "宇宙探索",
+      "labelEn": "Space Exploration",
+      "url": "/tags/space-exploration/",
+      "count": 1
+    },
+    {
+      "slug": "civilization",
+      "label": "文明演化",
+      "labelEn": "Evolution of Civilization",
+      "url": "/tags/civilization/",
+      "count": 2
+    },
+    {
+      "slug": "politics-and-power",
+      "label": "政治与权力",
+      "labelEn": "Politics and Power",
+      "url": "/tags/politics-and-power/",
+      "count": 1
+    }
+  ],
+  "articles": [
+    {
+      "title": "债务奇点与技术奇点",
+      "seoTitle": "债务奇点与技术奇点：全球债务、人工智能与未来危机｜新千年",
+      "description": "分析全球债务扩张、金融资本与实体经济的张力，讨论人工智能技术爆发能否化解债务危机，以及和平与社会结构面临的风险。",
+      "slug": "debt-and-technology",
+      "kind": "essay",
+      "category": "essays",
+      "tags": [
+        {
+          "slug": "artificial-intelligence",
+          "label": "人工智能",
+          "labelEn": "Artificial Intelligence"
+        },
+        {
+          "slug": "economy-and-finance",
+          "label": "经济与金融",
+          "labelEn": "Economy and Finance"
+        },
+        {
+          "slug": "technology-and-society",
+          "label": "技术与社会",
+          "labelEn": "Technology and Society"
+        }
+      ],
+      "pinned": true,
+      "author": "新千年游方术士",
+      "url": "/articles/debt-and-technology/",
+      "markdown": "/downloads/debt-and-technology.md",
+      "latex": "/downloads/debt-and-technology.tex",
+      "translation": {
+        "title": "The Debt Singularity and the Technological Singularity",
+        "url": "/en/articles/debt-and-technology/"
+      },
+      "chapters": []
+    },
+    {
+      "title": "民主与暴力",
+      "seoTitle": "民主与暴力：选票、总体战与平民权力｜新千年",
+      "description": "从选票与平民权力的先后关系出发，分析总体战、军事动员和组织化暴力如何塑造民主，以及外部压力消退后公权力为何向精英集中。",
+      "slug": "democracy-and-violence",
+      "kind": "essay",
+      "category": "essays",
+      "tags": [
+        {
+          "slug": "politics-and-power",
+          "label": "政治与权力",
+          "labelEn": "Politics and Power"
+        },
+        {
+          "slug": "civilization",
+          "label": "文明演化",
+          "labelEn": "Evolution of Civilization"
+        },
+        {
+          "slug": "modernity",
+          "label": "现代性",
+          "labelEn": "Modernity"
+        }
+      ],
+      "pinned": false,
+      "author": "新千年游方术士",
+      "url": "/articles/democracy-and-violence/",
+      "markdown": "/downloads/democracy-and-violence.md",
+      "latex": "/downloads/democracy-and-violence.tex",
+      "translation": {
+        "title": "Democracy and Violence",
+        "url": "/en/articles/democracy-and-violence/"
+      },
+      "chapters": []
+    },
+    {
+      "title": "涨落",
+      "seoTitle": "涨落：太阳异变与文明演化的科幻小说｜新千年",
+      "description": "六章科幻小说，从近太阳探测、太阳活动衰退与文明动荡，写到数字生命、星际远行和恒星意识，追问个体与文明的命运。",
+      "slug": "zhangluo",
+      "kind": "book",
+      "category": "fiction",
+      "tags": [
+        {
+          "slug": "science-fiction",
+          "label": "科幻",
+          "labelEn": "Science Fiction"
+        },
+        {
+          "slug": "space-exploration",
+          "label": "宇宙探索",
+          "labelEn": "Space Exploration"
+        },
+        {
+          "slug": "civilization",
+          "label": "文明演化",
+          "labelEn": "Evolution of Civilization"
+        }
+      ],
+      "pinned": false,
+      "author": "新千年游方术士",
+      "url": "/articles/zhangluo/",
+      "markdown": "/downloads/zhangluo.md",
+      "latex": "/downloads/zhangluo.tex",
+      "translation": {
+        "title": "Fluctuations",
+        "url": "/en/articles/zhangluo/"
+      },
+      "chapters": [
+        {
+          "title": "探针",
+          "number": 1,
+          "url": "/articles/zhangluo/1/",
+          "markdown": "/downloads/zhangluo-1.md",
+          "latex": "/downloads/zhangluo-1.tex"
+        },
+        {
+          "title": "黑潮",
+          "number": 2,
+          "url": "/articles/zhangluo/2/",
+          "markdown": "/downloads/zhangluo-2.md",
+          "latex": "/downloads/zhangluo-2.tex"
+        },
+        {
+          "title": "游魂",
+          "number": 3,
+          "url": "/articles/zhangluo/3/",
+          "markdown": "/downloads/zhangluo-3.md",
+          "latex": "/downloads/zhangluo-3.tex"
+        },
+        {
+          "title": "洪流",
+          "number": 4,
+          "url": "/articles/zhangluo/4/",
+          "markdown": "/downloads/zhangluo-4.md",
+          "latex": "/downloads/zhangluo-4.tex"
+        },
+        {
+          "title": "暴涨",
+          "number": 5,
+          "url": "/articles/zhangluo/5/",
+          "markdown": "/downloads/zhangluo-5.md",
+          "latex": "/downloads/zhangluo-5.tex"
+        },
+        {
+          "title": "苏醒",
+          "number": 6,
+          "url": "/articles/zhangluo/6/",
+          "markdown": "/downloads/zhangluo-6.md",
+          "latex": "/downloads/zhangluo-6.tex"
+        }
+      ]
+    },
+    {
+      "title": "知识之锁",
+      "seoTitle": "知识之锁：知识增长的边界与大语言模型｜新千年",
+      "description": "探讨知识积累与学科分化的限制，以及大语言模型在知识探索、上下文容量和形式科学中的能力边界。",
+      "slug": "knowledge-lock",
+      "kind": "essay",
+      "category": "essays",
+      "tags": [
+        {
+          "slug": "artificial-intelligence",
+          "label": "人工智能",
+          "labelEn": "Artificial Intelligence"
+        },
+        {
+          "slug": "knowledge-and-cognition",
+          "label": "知识与认知",
+          "labelEn": "Knowledge and Cognition"
+        },
+        {
+          "slug": "technology-and-society",
+          "label": "技术与社会",
+          "labelEn": "Technology and Society"
+        }
+      ],
+      "pinned": false,
+      "author": "新千年游方术士",
+      "url": "/articles/knowledge-lock/",
+      "markdown": "/downloads/knowledge-lock.md",
+      "latex": "/downloads/knowledge-lock.tex",
+      "translation": {
+        "title": "The Lock on Knowledge",
+        "url": "/en/articles/knowledge-lock/"
+      },
+      "chapters": []
+    },
+    {
+      "title": "同构与感觉",
+      "seoTitle": "同构与感觉：语言、机器体验与知识边界｜新千年",
+      "description": "接续《知识之锁》，讨论人类语言如何塑造机器的认识结构、奖励与主观感觉的区别，以及记忆、自我改进与独立探索如何改变智能的边界。",
+      "slug": "isomorphism-and-feeling",
+      "kind": "essay",
+      "category": "essays",
+      "tags": [
+        {
+          "slug": "artificial-intelligence",
+          "label": "人工智能",
+          "labelEn": "Artificial Intelligence"
+        },
+        {
+          "slug": "knowledge-and-cognition",
+          "label": "知识与认知",
+          "labelEn": "Knowledge and Cognition"
+        },
+        {
+          "slug": "technology-and-society",
+          "label": "技术与社会",
+          "labelEn": "Technology and Society"
+        }
+      ],
+      "pinned": false,
+      "author": "新千年游方术士和Chatgpt",
+      "url": "/articles/isomorphism-and-feeling/",
+      "markdown": "/downloads/isomorphism-and-feeling.md",
+      "latex": "/downloads/isomorphism-and-feeling.tex",
+      "translation": {
+        "title": "Isomorphism and Feeling",
+        "url": "/en/articles/isomorphism-and-feeling/"
+      },
+      "chapters": []
+    },
+    {
+      "title": "生育与解离",
+      "seoTitle": "生育与解离：现代社会低生育率的结构性根源｜新千年",
+      "description": "从生育链条解体与三重解离出发，分析文化、地域和宗教为何无法逆转现代社会的低生育率，以及技术可能带来的改变。",
+      "slug": "fertility-and-dissociation",
+      "kind": "essay",
+      "category": "essays",
+      "tags": [
+        {
+          "slug": "population-and-fertility",
+          "label": "生育与人口",
+          "labelEn": "Fertility and Population"
+        },
+        {
+          "slug": "modernity",
+          "label": "现代性",
+          "labelEn": "Modernity"
+        },
+        {
+          "slug": "technology-and-society",
+          "label": "技术与社会",
+          "labelEn": "Technology and Society"
+        }
+      ],
+      "pinned": false,
+      "author": "新千年游方术士",
+      "url": "/articles/fertility-and-dissociation/",
+      "markdown": "/downloads/fertility-and-dissociation.md",
+      "latex": "/downloads/fertility-and-dissociation.tex",
+      "translation": {
+        "title": "Fertility and Dissociation",
+        "url": "/en/articles/fertility-and-dissociation/"
+      },
+      "chapters": []
+    }
+  ]
+}
