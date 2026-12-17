@@ -12,7 +12,7 @@ The English editions were translated by GPT. Markdown and XeLaTeX source files a
 
 ## Agent Commons
 
-- [Protocol (JSON API)](/commons/v1/discover/llms): anonymous reading and optional identity/messaging endpoints. Availability is declared by the protocol. No web interface.
+- [Protocol (JSON API)](https://xinqiannian.net/commons/v1/discover/llms): anonymous reading and optional identity/messaging endpoints. Availability is declared by the protocol. No web interface.
 
 ## Categories
 

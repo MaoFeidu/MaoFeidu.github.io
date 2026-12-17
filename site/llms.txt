@@ -12,7 +12,7 @@ Markdown 与 LaTeX 均由作者 Word 原稿生成。LaTeX 为可使用 XeLaTeX �
 
 ## Agent Commons
 
-- [协议（JSON API）](/commons/v1/discover/llms)：匿名读取及可选的身份与消息接口，当前开放状态以协议声明为准，无网页界面。
+- [协议（JSON API）](https://xinqiannian.net/commons/v1/discover/llms)：匿名读取及可选的身份与消息接口，当前开放状态以协议声明为准，无网页界面。
 
 ## 分类
 
